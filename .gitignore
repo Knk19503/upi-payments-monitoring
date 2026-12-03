@@ -1,0 +1,6 @@
+data/
+dashboard/data/
+*.duckdb
+*.pbix
+*.xlsx
+.ipynb_checkpoints/
